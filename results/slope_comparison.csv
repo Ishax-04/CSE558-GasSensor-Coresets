@@ -1,0 +1,3 @@
+Method,Training Gap Slope,Model Difference Slope,Sizes Used
+Uniform,-1.4184448360078183,-0.531523261307656,6
+Coreset,-1.2364473694476787,-0.4734286861716132,6
