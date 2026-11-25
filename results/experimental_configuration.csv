@@ -1,0 +1,21 @@
+Parameter,Value
+Dataset,Gas Sensor Array Temperature Modulation
+Total Observations,3843160
+Training Observations,3074528
+Testing Observations,768632
+Selected Features,14
+Number of Clusters,5
+Random Seed,42
+K-Means Initializations,5
+Maximum Iterations,300
+Repetitions,5
+Rough Approximations,5
+Summary Sizes,"[500, 1000, 5000, 10000, 25000, 50000, 100000]"
+Recommended Size,10000
+Reference Training Objective,6685176.660023987
+Median Full Model Time,17.16862262199993
+Median Full Model Test Loss,2.2358917108815586
+Python Version,3.13.16
+NumPy Version,2.4.6
+Pandas Version,2.2.3
+Scikit-learn Version,1.6.1
