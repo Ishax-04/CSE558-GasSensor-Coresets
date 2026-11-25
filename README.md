@@ -123,7 +123,7 @@ At 10,000 observations:
 
 ## 7. Repository Structure
 
-- `CSE558_MT26166_EndTerm.ipynb` – Complete implementation and documentation.
+- `MT26166_GasSensor_Coreset.ipynb` – Complete implementation and documentation.
 - `results/` – Experimental results and statistical summaries.
 - `figures/` – Generated plots and visualizations.
 - `requirements.txt` – Python dependencies.
